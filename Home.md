@@ -1,4 +1,4 @@
-# # My Approach to Telling a Data Project 'Code Story'
+# My Approach to Telling a Data Project 'Code Story'
 
 ## Business and Customer Goals
 The goals describe the motivating questions this project.  What problem or opportunity is the business needing to address?  Who will consume the information?  What operational constraints must the data deliver within?
