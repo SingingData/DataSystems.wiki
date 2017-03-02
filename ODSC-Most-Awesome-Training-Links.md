@@ -29,3 +29,6 @@ https://docs.databricks.com   (applies to spark open source)
 ## Micheleen Harris
 https://github.com/michhar/bot-masterclass
 
+
+# Great Jupyter Notebook Command Site
+http://support.datascientistworkbench.com/knowledgebase/topics/114831-jupyter-notebooks
