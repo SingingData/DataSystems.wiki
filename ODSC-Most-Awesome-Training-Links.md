@@ -24,3 +24,8 @@ https://odsc-adbreind.c9users.io/labs.dbc
 ### Programming guides:
 http://spark.apache.org/docs/latest/
 https://docs.databricks.com   (applies to spark open source)
+
+# Bots and Cognitive Services
+## Micheleen Harris
+https://github.com/michhar/bot-masterclass
+
